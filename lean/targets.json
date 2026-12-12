@@ -11,7 +11,7 @@
   "schema": "mathesis.paper-targets.v1",
   "targets": {
     "proposition": {
-      "kind": "open-question",
+      "kind": "written-result",
       "reading": {
         "en": {
           "statement": "For every compact connected $K\\subseteq\\mathbb C$ and every integer $n\\geq 1$, does every degree-$n$ Fekete polynomial $F_a$ of $K$ minimize unit-lemniscate area among the polynomials in $P_n(K)$? Equivalently, is it always true that\n$$\nm(\\Lambda_{F_a})\\leq m(\\Lambda_p)\n\\qquad\\text{for every }p\\in P_n(K)?\n$$",
@@ -29,11 +29,11 @@
           "Subhajit Ghosh",
           "Koushik Ramachandran"
         ],
-        "locator": "§3, p. 10, first paragraph, immediately after the proof of Proposition 3.6 (“While the above proposition proves … We leave this as an open question”). Definitions in §1, p. 1, and §3, p. 4.",
+        "locator": "Section Three, page ten, first paragraph after the proof of Proposition Three point Six, where the authors ask whether Fekete polynomials minimize area on connected sets. Section One, page one, gives the area definitions and the first numbered equation. The closed unit disk paragraph on page two supplies the bounds that imply the negative answer. Section Three, page four, defines the Fekete tuples and polynomials.",
         "path": "README.md",
-        "prior_credit": "Ghosh and Ramachandran posed the connected-set question and gave a disconnected counterexample in Proposition 3.6. TrureTuring’s pinned Lean result gives a degree-four counterexample on the compact interval [−20,20].",
-        "revision": "baf5dfcbe1dcad27bb22e0da4f071d94e25ca2d9",
-        "sha256": "c9e11cb22118db43f1efed1f42bd26d34c3263165fc1a15d856f3111b4ebf0ed"
+        "prior_credit": "Subhajit Ghosh and Koushik Ramachandran posed the connected-set question and gave a disconnected counterexample in Proposition Three point Six. On page two they record a uniform positive lower bound for Fekete areas on the closed unit disk. They credit Paul Erdős, Fritz Herzog and George Piranian with showing that the area infimum over all degrees on that disk is zero. Together with the first numbered equation on page one, these statements imply a smaller-area admissible competitor in the same degree on the disk. The fixed Trureturing result gives a degree-four counterexample on the closed real interval from minus twenty to twenty.",
+        "revision": "bc8d9dc166b8cd812f888f26ab9b1e44f612e258",
+        "sha256": "51fea6b633d98facab1eae9b9d3e711e5874ed9ef4f0323650632315c497fae2"
       },
       "state": "preparing",
       "target_digest": "f5fcae70071ca174da90180aee0494fd488b93f97e935873d270637221f9b8c7"
